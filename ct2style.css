@@ -116,6 +116,14 @@ tr:nth-child(even) {
   background: #5bc098;
 }
 
+.paff2-text {
+  color: #e0d5b8;
+}
+
+.paff2-bg {
+  background: #e0d5b8;
+}
+
 .neko-text {
   color: #c481a2;
 }
